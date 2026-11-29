@@ -1,0 +1,658 @@
+/*
+================================================
+Project: BookNest
+CSS Styling
+Developed by: Somya Barolia
+================================================
+*/
+
+
+/* ========================================
+   1. UNIVERSAL STYLING
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #faf8f2;
+    color: #333333;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   2. NAVIGATION BAR
+======================================== */
+
+.navigation {
+    background-color: #183d32;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+}
+
+.logo h1 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #e8c78b;
+}
+
+
+/* ========================================
+   3. HERO SECTION
+======================================== */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 7%;
+    background-color: #f1eadc;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    color: #183d32;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #5d625b;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.hero-content a {
+    text-decoration: none;
+}
+
+.hero-content button {
+    background-color: #b47a43;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-content button:hover,
+.hero-content button:focus {
+    background-color: #183d32;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ========================================
+   4. FEATURED BOOKS SECTION
+======================================== */
+
+.featured-books {
+    width: 100%;
+    padding: 75px 5%;
+    background-color: #faf8f2;
+}
+
+.featured-books > h2 {
+    color: #183d32;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.section-description {
+    color: #666666;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   5. READING LIST SUMMARY
+======================================== */
+
+.reading-list {
+    width: 100%;
+    max-width: 700px;
+    margin: 10px auto 40px;
+    padding: 25px;
+    background-color: #eee7d9;
+    border: 1px solid #d8cbb5;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.reading-list h2 {
+    color: #183d32;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+#reading-list-count {
+    color: #183d32;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#reading-list-message {
+    color: #b47a43;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#reading-list-books {
+    color: #555b54;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   6. BOOK CARDS CONTAINER
+======================================== */
+
+.book-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+
+/* ========================================
+   7. INDIVIDUAL BOOK CARDS
+======================================== */
+
+.book-card {
+    flex: 1 1 20%;
+    min-width: 0;
+    max-width: 320px;
+    background-color: #ffffff;
+    padding: 22px;
+    border: 1px solid #eee8dc;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.book-card img {
+    width: 150px;
+    height: 215px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.book-card h3 {
+    color: #183d32;
+    font-size: 21px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.book-card p {
+    width: 100%;
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.book-card p strong {
+    color: #333333;
+}
+
+.book-card button {
+    width: 100%;
+    background-color: #183d32;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: auto;
+    transition: 0.3s;
+}
+
+.book-card button:hover,
+.book-card button:focus {
+    background-color: #b47a43;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   8. ABOUT US SECTION
+======================================== */
+
+.about-us {
+    background-color: #eee7d9;
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.about-us h2 {
+    color: #183d32;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-us p {
+    max-width: 850px;
+    margin: 0 auto;
+    color: #555b54;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+/* ========================================
+   9. CONTACT SECTION
+======================================== */
+
+.contact {
+    background-color: #faf8f2;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #183d32;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.contact p {
+    color: #666666;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.contact a {
+    color: #b47a43;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact a:hover,
+.contact a:focus {
+    color: #183d32;
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   10. FOOTER SECTION
+======================================== */
+
+.footer {
+    background-color: #183d32;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 10%;
+}
+
+.footer h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.footer p {
+    color: #d5dfd8;
+    font-size: 14px;
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   11. TABLET RESPONSIVE DESIGN
+   Screens up to 1024px
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .navigation {
+        padding: 20px 4%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    .featured-books {
+        padding: 60px 5%;
+    }
+
+    .book-list {
+        gap: 20px;
+    }
+
+    .book-card {
+        flex: 1 1 40%;
+        max-width: 400px;
+    }
+
+    .about-us,
+    .contact {
+        padding: 60px 7%;
+    }
+
+}
+
+
+/* ========================================
+   12. MOBILE RESPONSIVE DESIGN
+   Screens up to 600px
+======================================== */
+
+@media (max-width: 600px) {
+
+    /* Navigation */
+
+    .navigation {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 15px;
+    }
+
+    .logo h1 {
+        font-size: 27px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 250px;
+    }
+
+
+    /* Featured Books */
+
+    .featured-books {
+        padding: 50px 20px;
+    }
+
+    .featured-books > h2 {
+        font-size: 30px;
+    }
+
+    .section-description {
+        font-size: 14px;
+    }
+
+
+    /* Reading List */
+
+    .reading-list {
+        padding: 20px 15px;
+        margin-bottom: 30px;
+    }
+
+    .reading-list h2 {
+        font-size: 23px;
+    }
+
+
+    /* Book Cards */
+
+    .book-list {
+        gap: 25px;
+    }
+
+    .book-card {
+        flex: 1 1 100%;
+        width: 100%;
+        max-width: 380px;
+    }
+
+
+    /* About Us */
+
+    .about-us {
+        padding: 50px 22px;
+    }
+
+    .about-us h2 {
+        font-size: 29px;
+    }
+
+    .about-us p {
+        font-size: 15px;
+    }
+
+
+    /* Contact */
+
+    .contact {
+        padding: 50px 20px;
+    }
+
+    .contact h2 {
+        font-size: 29px;
+    }
+
+    .contact p {
+        font-size: 15px;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .footer h2 {
+        font-size: 25px;
+    }
+
+    .footer p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* ========================================
+   13. VERSION 2 ADDITIONS
+======================================== */
+
+/* Welcome banner (under the navigation) */
+
+.welcome-banner {
+    background-color: #eee7d9;
+    padding: 18px 7%;
+    text-align: center;
+    border-bottom: 1px solid #d8cbb5;
+}
+
+.welcome-banner p {
+    margin: 3px 0;
+}
+
+#welcome-message {
+    color: #183d32;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#availability-message {
+    color: #b47a43;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Book search area */
+
+.search-area {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 0 auto 12px;
+}
+
+.search-area input {
+    flex: 1 1 250px;
+    max-width: 380px;
+    padding: 12px 16px;
+    border: 1px solid #d8cbb5;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #333333;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.search-area input:focus {
+    outline: 2px solid #b47a43;
+    border-color: #b47a43;
+}
+
+#search-btn {
+    background-color: #183d32;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-btn:hover,
+#search-btn:focus {
+    background-color: #b47a43;
+    transform: translateY(-2px);
+}
+
+#search-message {
+    color: #b47a43;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    min-height: 1.7em;
+    margin-bottom: 25px;
+}
+
+
+/* Button after a book is added (keep this last) */
+
+.book-card button:disabled {
+    background-color: #8fa89c;
+    cursor: not-allowed;
+    transform: none;
+}

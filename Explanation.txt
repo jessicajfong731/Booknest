@@ -1,0 +1,8 @@
+Project: BookNest - Version 2
+
+For Version 2, I kept my original BookNest design and added interactive JavaScript features. Each book card now has an "Add to Reading List" button, and I added a search area and a welcome message.
+When a book is added, a function increases the reading-list count (a number that starts at 0), shows a confirmation message with the book's title, and adds the title to the "My Reading List" section. The button is then disabled so the same book cannot be added twice.
+The search area reads the text typed in the input box using .value and displays a message with the title the user entered. If the box is empty, it asks the user to type a title.
+The welcome banner shows "Welcome to BookNest!" and uses an if / else condition with a Boolean variable to show whether the featured book is in stock or out of stock.
+I used let and const for variables, getElementById() and querySelector() to find elements, textContent to update text, and onclick to run my functions.
+In style.css, I added styles for the welcome banner, search area, and buttons, using flex-wrap so the layout stays readable on small screens.

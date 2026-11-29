@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Your Little Corner of Books</title>
+
+    <!--
+        Project: BookNest
+        HTML Structure
+        Developed by: Somya Barolia
+    -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Section -->
+    <div class="navigation" id="home">
+
+        <div class="logo">
+            <h1>BookNest</h1>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#featured-books">Featured Books</a>
+            <a href="#about-us">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+
+    <!-- Welcome Banner -->
+    <div class="welcome-banner">
+        <p id="welcome-message"></p>
+        <p id="availability-message"></p>
+    </div>
+
+
+    <!-- Hero Section -->
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <h1>Find Your Next Favourite Story.</h1>
+
+            <p>
+                Welcome to BookNest, your little corner of books!
+                Explore inspiring stories, discover new ideas and
+                find the perfect book to accompany your next adventure.
+                Your next favourite read is waiting for you.
+            </p>
+
+            <a href="#featured-books">
+                <button>Explore Books</button>
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66"
+                alt="Cosy bookstore filled with shelves of books"
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- Featured Books Section -->
+    <div class="featured-books" id="featured-books">
+
+        <h2>Featured Books</h2>
+
+        <p class="section-description">
+            Discover stories that inspire, educate and entertain.
+            Here are some of our favourite picks for you.
+        </p>
+
+
+        <!-- Book Search Area -->
+        <div class="search-area">
+            <input type="text" id="search-input" placeholder="Search for a book title">
+            <button id="search-btn" onclick="searchBook()">Search</button>
+        </div>
+        <p id="search-message"></p>
+
+
+        <!-- Reading List Summary -->
+        <div class="reading-list">
+
+            <h2>My Reading List</h2>
+
+            <p id="reading-list-count">
+                Books added: 0
+            </p>
+
+            <p id="reading-list-message">
+                Your reading list is waiting for some books!
+            </p>
+
+            <p id="reading-list-books">
+                No books added yet.
+            </p>
+
+        </div>
+
+
+        <!-- Book Cards Container -->
+        <div class="book-list">
+
+
+            <!-- Book Card 1 -->
+            <div class="book-card">
+
+                <img
+                    src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
+                    alt="Cover of The Alchemist by Paulo Coelho"
+                >
+
+                <h3>The Alchemist</h3>
+
+                <p><strong>Author:</strong> Paulo Coelho</p>
+
+                <p>
+                    A young shepherd travels in search of treasure
+                    and discovers the importance of following his dreams.
+                </p>
+
+                <p><strong>Price:</strong> $14.99</p>
+
+                <p><strong>Availability:</strong> In Stock</p>
+
+                <button onclick="addToReadingList(this)">
+                    Add to Reading List
+                </button>
+
+            </div>
+
+
+            <!-- Book Card 2 -->
+            <div class="book-card">
+
+                <img
+                    src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+                    alt="Cover of Atomic Habits by James Clear"
+                >
+
+                <h3>Atomic Habits</h3>
+
+                <p><strong>Author:</strong> James Clear</p>
+
+                <p>
+                    Learn how small daily improvements can create
+                    powerful habits and transform your life.
+                </p>
+
+                <p><strong>Price:</strong> $18.99</p>
+
+                <p><strong>Availability:</strong> In Stock</p>
+
+                <button onclick="addToReadingList(this)">
+                    Add to Reading List
+                </button>
+
+            </div>
+
+
+            <!-- Book Card 3 -->
+            <div class="book-card">
+
+                <img
+                    src="https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
+                    alt="Cover of The Psychology of Money by Morgan Housel"
+                >
+
+                <h3>The Psychology of Money</h3>
+
+                <p><strong>Author:</strong> Morgan Housel</p>
+
+                <p>
+                    Explore how emotions, behaviour and personal
+                    experiences influence the way we think about money.
+                </p>
+
+                <p><strong>Price:</strong> $16.99</p>
+
+                <p><strong>Availability:</strong> In Stock</p>
+
+                <button onclick="addToReadingList(this)">
+                    Add to Reading List
+                </button>
+
+            </div>
+
+
+            <!-- Book Card 4 -->
+            <div class="book-card">
+
+                <img
+                    src="https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg"
+                    alt="Cover of Ikigai by Héctor García and Francesc Miralles"
+                >
+
+                <h3>Ikigai</h3>
+
+                <p>
+                    <strong>Authors:</strong>
+                    Héctor García and Francesc Miralles
+                </p>
+
+                <p>
+                    Discover the Japanese concept of finding purpose,
+                    happiness and meaning in everyday life.
+                </p>
+
+                <p><strong>Price:</strong> $15.99</p>
+
+                <p><strong>Availability:</strong> In Stock</p>
+
+                <button onclick="addToReadingList(this)">
+                    Add to Reading List
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- About Us Section -->
+    <div class="about-us" id="about-us">
+
+        <h2>About BookNest</h2>
+
+        <p>
+            At BookNest, we believe that every book has a story waiting
+            to be discovered. Our goal is to help readers explore
+            different worlds, learn new things and find their next
+            favourite read. Whether you love fiction, personal
+            development or inspiring life stories, BookNest is here
+            to make your reading journey special.
+        </p>
+
+    </div>
+
+
+    <!-- Contact Section -->
+    <div class="contact" id="contact">
+
+        <h2>Get in Touch</h2>
+
+        <p>
+            Have a question, a book recommendation or simply want to
+            say hello? We would love to hear from you!
+        </p>
+
+        <p>
+            Email us at:
+            <a href="mailto:hello@booknest.com">
+                hello@booknest.com
+            </a>
+        </p>
+
+    </div>
+
+
+    <!-- Footer Section -->
+    <div class="footer">
+
+        <h2>BookNest</h2>
+
+        <p>&copy; 2026 BookNest. All rights reserved.</p>
+
+        <p>
+            Happy reading! Keep exploring, keep learning and let
+            every page take you somewhere new.
+        </p>
+
+        <p>Developed by Somya Barolia</p>
+
+    </div>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
